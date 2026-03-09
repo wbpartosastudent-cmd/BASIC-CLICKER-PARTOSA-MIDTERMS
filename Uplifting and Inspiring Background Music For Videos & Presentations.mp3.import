@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://5v7omaie26gs"
+path="res://.godot/imported/Uplifting and Inspiring Background Music For Videos & Presentations.mp3-ff739deb8c7a156afe1a9ea17b523ca9.mp3str"
+
+[deps]
+
+source_file="res://Uplifting and Inspiring Background Music For Videos & Presentations.mp3"
+dest_files=["res://.godot/imported/Uplifting and Inspiring Background Music For Videos & Presentations.mp3-ff739deb8c7a156afe1a9ea17b523ca9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
